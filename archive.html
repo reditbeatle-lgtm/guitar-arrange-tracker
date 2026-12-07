@@ -36,12 +36,13 @@
     .pub { font-size: 12px; color: #a99a88; margin-top: 4px; }
     .empty { color: #8a7d6e; font-style: italic; }
     footer { margin: 40px 0 16px; color: #b09c88; font-size: 12px; text-align: center; }
-    .arch-list { list-style: none; padding: 0; margin: 20px 0; }
-    .arch-list li { margin: 0 0 10px; }
-    .arch-list a { display: block; background: #fff; border-radius: 10px; padding: 14px 18px;
-      text-decoration: none; color: #8a4f26; font-size: 16px; font-weight: 600;
-      box-shadow: 0 1px 3px rgba(80,60,40,.08); transition: transform .15s, box-shadow .15s; }
-    .arch-list a:hover { transform: translateY(-3px); box-shadow: 0 8px 20px rgba(120,80,40,.18); }
+  </style>
+  <style>
+    .arclist { list-style: none; padding: 0; margin: 16px 0; }
+    .arclist li { margin: 0 0 2px; }
+    .arclist a { display: inline-block; color: #b5713f; text-decoration: none; padding: 8px 12px;
+      border-radius: 8px; font-size: 15px; transition: background .12s; }
+    .arclist a:hover { background: #f0e7db; text-decoration: none; }
   </style>
 </head>
 <body>
@@ -49,9 +50,11 @@
     <a class="back" href="index.html">← 最新ページへ</a>
     <header>
       <h1>ギターアレンジ・トラッカー アーカイブ</h1>
-      <div class="sub">過去の収集結果一覧（124 日分）</div>
+      <div class="sub">過去の検索結果一覧 ／ 全 125 日分</div>
     </header>
-    <ul class="arch-list">
+    <section>
+      <ul class="arclist">
+        <li><a href="archive/2026-12-07.html">2026-12-07</a></li>
         <li><a href="archive/2026-12-06.html">2026-12-06</a></li>
         <li><a href="archive/2026-12-05.html">2026-12-05</a></li>
         <li><a href="archive/2026-12-03.html">2026-12-03</a></li>
@@ -176,8 +179,9 @@
         <li><a href="archive/2026-07-01.html">2026-07-01</a></li>
         <li><a href="archive/2026-06-30.html">2026-06-30</a></li>
         <li><a href="archive/2026-06-29.html">2026-06-29</a></li>
-    </ul>
-    <footer>Guitar Arrange Tracker ・ 2026-12-06</footer>
+      </ul>
+    </section>
+    <footer>ギターアレンジ・トラッカー</footer>
   </div>
 </body>
 </html>
