@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>&#12462;&#12479;&#12540;&#12450;&#12524;&#12531;&#12472;&#12539;&#12488;&#12521;&#12483;&#12459;&#12540; &#12450;&#12540;&#12459;&#12452;&#12502;</title>
+  <style>
+    :root { --bg:#faf8f5; --card:#ffffff; --accent:#b5713f; --text:#3a3129; --muted:#8a7d70; --line:#eadfd3; }
+    * { box-sizing:border-box; }
+    body { margin:0; font-family:-apple-system,BlinkMacSystemFont,"Hiragino Kaku Gothic ProN","Yu Gothic",Meiryo,sans-serif; background:var(--bg); color:var(--text); line-height:1.6; }
+    .wrap { max-width:1100px; margin:0 auto; padding:24px 16px 56px; }
+    .back { display:inline-block; color:var(--accent); text-decoration:none; font-size:.9rem; margin-bottom:12px; }
+    .back:hover { text-decoration:underline; }
+    header h1 { margin:.2em 0 .1em; font-size:1.8rem; color:var(--accent); }
+    header .meta { color:var(--muted); font-size:.9rem; margin-bottom:8px; }
+    .section-head { display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:10px; margin:32px 0 14px; border-bottom:2px solid var(--line); padding-bottom:8px; }
+    .section-head h2 { margin:0; font-size:1.3rem; }
+    .section-head .count { color:var(--muted); font-size:.95rem; font-weight:normal; }
+    .play-all { background:var(--accent); color:#fff; text-decoration:none; padding:8px 14px; border-radius:999px; font-size:.85rem; white-space:nowrap; transition:transform .12s ease, box-shadow .12s ease; }
+    .play-all:hover { transform:translateY(-2px); box-shadow:0 4px 12px rgba(181,113,63,.35); }
+    .grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(240px,1fr)); gap:18px; }
+    .card { background:var(--card); border:1px solid var(--line); border-radius:12px; overflow:hidden; text-decoration:none; color:inherit; display:flex; flex-direction:column; transition:transform .15s ease, box-shadow .15s ease; }
+    .card:hover { transform:translateY(-4px); box-shadow:0 8px 20px rgba(58,49,41,.14); }
+    .thumb { width:100%; aspect-ratio:16/9; object-fit:cover; background:#efe7dd; display:block; }
+    .card-body { padding:12px 14px 14px; }
+    .card-title { font-weight:600; font-size:.95rem; margin-bottom:6px; display:-webkit-box; -webkit-line-clamp:2; -webkit-box-orient:vertical; overflow:hidden; }
+    .card-channel { color:var(--accent); font-size:.85rem; }
+    .card-date { color:var(--muted); font-size:.78rem; margin-top:4px; }
+    .empty { color:var(--muted); background:var(--card); border:1px dashed var(--line); border-radius:12px; padding:20px; text-align:center; }
+    footer { margin-top:40px; color:var(--muted); font-size:.8rem; text-align:center; }
+    ul.archive-list { list-style:none; padding:0; }
+    ul.archive-list li { background:var(--card); border:1px solid var(--line); border-radius:10px; margin-bottom:10px; transition:transform .12s ease, box-shadow .12s ease; }
+    ul.archive-list li:hover { transform:translateY(-2px); box-shadow:0 6px 16px rgba(58,49,41,.12); }
+    ul.archive-list a { display:block; padding:14px 18px; color:var(--accent); text-decoration:none; font-weight:600; }
+    .empty-li { padding:14px 18px; color:var(--muted); }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <a class="back" href="index.html">&#8592; &#26368;&#26032;&#29256;&#12408;</a>
+    <header>
+      <h1>&#12462;&#12479;&#12540;&#12450;&#12524;&#12531;&#12472;&#12539;&#12488;&#12521;&#12483;&#12459;&#12540; &#12450;&#12540;&#12459;&#12452;&#12502;</h1>
+      <div class="meta">&#36942;&#21435;&#12398;&#26908;&#32034;&#32080;&#26524;&#19968;&#35239;</div>
+    </header>
+    <ul class="archive-list">
+      <li><a href="archive/2026-12-15.html">2026-12-15</a></li>
+    </ul>
+  </div>
+</body>
+</html>
