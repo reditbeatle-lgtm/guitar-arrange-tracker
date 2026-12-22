@@ -1,0 +1,927 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ギターアレンジ・トラッカー</title>
+<style>
+    :root {
+      --bg: #faf8f5;
+      --card: #ffffff;
+      --accent: #b5713f;
+      --text: #3a3028;
+      --muted: #8a7d70;
+      --border: #ece4da;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Noto Sans JP", "Yu Gothic", Meiryo, sans-serif;
+      line-height: 1.5;
+    }
+    .wrap { max-width: 1100px; margin: 0 auto; padding: 24px 16px 64px; }
+    .backlink {
+      display: inline-block;
+      color: var(--accent);
+      text-decoration: none;
+      font-size: 0.9rem;
+      margin-bottom: 16px;
+    }
+    .backlink:hover { text-decoration: underline; }
+    header h1 {
+      font-size: 1.8rem;
+      margin: 0 0 6px;
+      color: var(--accent);
+    }
+    header .sub { color: var(--muted); font-size: 0.95rem; margin: 0 0 28px; }
+    .section-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 10px;
+      border-bottom: 2px solid var(--border);
+      padding-bottom: 8px;
+      margin: 32px 0 18px;
+    }
+    .section-head h2 { font-size: 1.25rem; margin: 0; }
+    .section-head .count { color: var(--muted); font-size: 0.9rem; font-weight: normal; }
+    .play-all {
+      background: var(--accent);
+      color: #fff;
+      text-decoration: none;
+      padding: 7px 14px;
+      border-radius: 999px;
+      font-size: 0.85rem;
+      white-space: nowrap;
+      transition: background 0.15s ease;
+    }
+    .play-all:hover { background: #9c5f31; }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
+      gap: 16px;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      overflow: hidden;
+      text-decoration: none;
+      color: inherit;
+      display: flex;
+      flex-direction: column;
+      transition: transform 0.15s ease, box-shadow 0.15s ease;
+    }
+    .card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 8px 20px rgba(120, 90, 50, 0.18);
+    }
+    .thumb { aspect-ratio: 16 / 9; background: #e9e1d7; overflow: hidden; }
+    .thumb img { width: 100%; height: 100%; object-fit: cover; display: block; }
+    .meta { padding: 12px 14px; }
+    .card-title {
+      font-weight: 600;
+      font-size: 0.95rem;
+      margin-bottom: 6px;
+      display: -webkit-box;
+      -webkit-line-clamp: 2;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+    }
+    .channel { color: var(--text); font-size: 0.85rem; }
+    .pub { color: var(--muted); font-size: 0.8rem; margin-top: 4px; }
+    .empty { color: var(--muted); padding: 20px 0; }
+    @media (max-width: 480px) {
+      .grid { grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); }
+    }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <a class="backlink" href="archive.html">&larr; アーカイブ一覧へ</a>
+    <header>
+      <h1>ギターアレンジ・トラッカー</h1>
+      <p class="sub">検索日: 2026-12-22 ／ 総件数: 100件</p>
+    </header>
+  <section>
+    <div class="section-head">
+      <h2>クラシックギター・アレンジ <span class="count">(50件)</span></h2>
+      <a class="play-all" href="https://www.youtube.com/watch_videos?video_ids=zmX-ls1OzyU,CX3gow-V9d0,AVGDRH4QPNk,2ymtQZ2SPQI,bd8eYyoOlbs,9LTqZ1h3oWI,_yC6Tg-cDfA,5-STiJXPb6Q,a3iDESBFzgI,cf-PXSHegH8,XFHamK06J1I,e37ULJqx1UY,vUnWna37NuQ,knjUsVGIoKs,Ds9LALzgZ3M,lOcvmp2Jm1g,9qKBIapv378,kbfzz4_kJDk,wFCmgZScOk0,1DkhlYA9U9M,_n96B80wPm8,24fNgzjajvY,kX_6cfr66iA,0lLv1PY_En8,jUbTcqlOCic,NbVH0TiUiUg,UM5lyKUmPQE,w8qU05sqa7M,wZnRiPdpSVM,zTNL_BlTQMg,TZNN03bcnP8,h3F2qc3uMPo,k48A25d3kWI,ZVfIQ_bwC0c,eAUclA2gju4,5f8mSeSHWFw,bt7Hy-mXd5I,DP58O7lU4Uo,xzEBHCCjAFA,_KQU6Jm_6eQ,mN4Fu9Fp1o0,Z6c3CiAuftI,U0lS_dXsNyA,GeD8je-r7rs,SYSUKgTmh9k,XNqfbsb-PWE,gdQ4ZCg9GGo,zPezjETWmaY,DBejMLECl34,CbvEs1RUuq4" target="_blank" rel="noopener">&#9654; 全部まとめて再生</a>
+    </div>
+    <div class="grid">
+      <a class="card" href="https://www.youtube.com/watch?v=zmX-ls1OzyU" target="_blank" rel="noopener">
+        <div class="thumb"><img src="https://i.ytimg.com/vi/zmX-ls1OzyU/mqdefault.jpg" alt="" loading="lazy"></div>
+        <div class="meta">
+          <div class="card-title">Summer Nights - Grease, Solo Classical Guitar #summer #grease  #classicalguitar #acousticguitar</div>
+          <div class="channel">Igor Selutin</div>
+          <div class="pub">2026-12-22 11:05 UTC</div>
+        </div>
+      </a>
+      <a class="card" href="https://www.youtube.com/watch?v=CX3gow-V9d0" target="_blank" rel="noopener">
+        <div class="thumb"><img src="https://i.ytimg.com/vi/CX3gow-V9d0/mqdefault.jpg" alt="" loading="lazy"></div>
+        <div class="meta">
+          <div class="card-title">Crossing Rhythms - Nano piece for 22nd December by Annette Kruisbrink</div>
+          <div class="channel">James Phillips Classical Guitar </div>
+          <div class="pub">2026-12-22 11:00 UTC</div>
+        </div>
+      </a>
+      <a class="card" href="https://www.youtube.com/watch?v=AVGDRH4QPNk" target="_blank" rel="noopener">
+        <div class="thumb"><img src="https://i.ytimg.com/vi/AVGDRH4QPNk/mqdefault.jpg" alt="" loading="lazy"></div>
+        <div class="meta">
+          <div class="card-title">The Last Eclipse - A Tragic &amp; Poetic Love Story on Solo Classical Guitar</div>
+          <div class="channel">Dien Le Guitar Pro</div>
+          <div class="pub">2026-12-22 11:00 UTC</div>
+        </div>
+      </a>
+      <a class="card" href="https://www.youtube.com/watch?v=2ymtQZ2SPQI" target="_blank" rel="noopener">
+        <div class="thumb"><img src="https://i.ytimg.com/vi/2ymtQZ2SPQI/mqdefault.jpg" alt="" loading="lazy"></div>
+        <div class="meta">
+          <div class="card-title">Why Nausicaä’s Ending Still Hits Hard 40 Years On</div>
+          <div class="channel">Guitar KK</div>
+          <div class="pub">2026-12-22 11:00 UTC</div>
+        </div>
+      </a>
+      <a class="card" href="https://www.youtube.com/watch?v=bd8eYyoOlbs" target="_blank" rel="noopener">
+        <div class="thumb"><img src="https://i.ytimg.com/vi/bd8eYyoOlbs/mqdefault.jpg" alt="" loading="lazy"></div>
+        <div class="meta">
+          <div class="card-title">Power Ballad / Domo Genesis &amp; the Alchemist #guitar #music #fingerstyle #powerballad #hiphop</div>
+          <div class="channel">מיכאל גרבר  Michael Garber</div>
+          <div class="pub">2026-12-22 10:48 UTC</div>
+        </div>
+      </a>
+      <a class="card" href="https://www.youtube.com/watch?v=9LTqZ1h3oWI" target="_blank" rel="noopener">
+        <div class="thumb"><img src="https://i.ytimg.com/vi/9LTqZ1h3oWI/mqdefault.jpg" alt="" loading="lazy"></div>
+        <div class="meta">
+          <div class="card-title">Rameau – Menuet en Rondeau in C Major  Guitar Cover</div>
+          <div class="channel">Philippe pencet</div>
+          <div class="pub">2026-12-22 10:29 UTC</div>
+        </div>
+      </a>
+      <a class="card" href="https://www.youtube.com/watch?v=_yC6Tg-cDfA" target="_blank" rel="noopener">
+        <div class="thumb"><img src="https://i.ytimg.com/vi/_yC6Tg-cDfA/mqdefault.jpg" alt="" loading="lazy"></div>
+        <div class="meta">
+          <div class="card-title">The World&#x27;s Finest Classical Instrumental Music, Relaxing Guitar Music Eliminates Stress</div>
+          <div class="channel">Golden Horizon Guitar</div>
+          <div class="pub">2026-12-22 10:00 UTC</div>
+        </div>
+      </a>
+      <a class="card" href="https://www.youtube.com/watch?v=5-STiJXPb6Q" target="_blank" rel="noopener">
+        <div class="thumb"><img src="https://i.ytimg.com/vi/5-STiJXPb6Q/mqdefault.jpg" alt="" loading="lazy"></div>
+        <div class="meta">
+          <div class="card-title">Pizzicato by Anton Garcia Abril | Detailed Guitar Tab, Sheet Music, &amp; MIDI Tutorial</div>
+          <div class="channel">Classclef: Classical &amp; Latin Guitar Tabs + Notes </div>
+          <div class="pub">2026-12-22 10:00 UTC</div>
+        </div>
+      </a>
+      <a class="card" href="https://www.youtube.com/watch?v=a3iDESBFzgI" target="_blank" rel="noopener">
+        <div class="thumb"><img src="https://i.ytimg.com/vi/a3iDESBFzgI/mqdefault.jpg" alt="" loading="lazy"></div>
+        <div class="meta">
+          <div class="card-title">The Secret Garden of Paris 🌹 | French Accordion, Violin &amp; Classical Guitar</div>
+          <div class="channel">MÉLODIORA PARIS</div>
+          <div class="pub">2026-12-22 10:00 UTC</div>
+        </div>
+      </a>
+      <a class="card" href="https://www.youtube.com/watch?v=cf-PXSHegH8" target="_blank" rel="noopener">
+        <div class="thumb"><img src="https://i.ytimg.com/vi/cf-PXSHegH8/mqdefault.jpg" alt="" loading="lazy"></div>
+        <div class="meta">
+          <div class="card-title">Flamenco Guitar Music – 12 Hours Classical Guitar &amp; Castanets | Moonlit Granada</div>
+          <div class="channel">Spanish Background Music</div>
+          <div class="pub">2026-12-22 09:51 UTC</div>
+        </div>
+      </a>
+      <a class="card" href="https://www.youtube.com/watch?v=XFHamK06J1I" target="_blank" rel="noopener">
+        <div class="thumb"><img src="https://i.ytimg.com/vi/XFHamK06J1I/mqdefault.jpg" alt="" loading="lazy"></div>
+        <div class="meta">
+          <div class="card-title">Gabriel Faure– Pavane, Op.50 | Classical Guitar Arrangement + TAB | Özkan Gülhan</div>
+          <div class="channel">Guitar Tab Studio</div>
+          <div class="pub">2026-12-22 09:00 UTC</div>
+        </div>
+      </a>
+      <a class="card" href="https://www.youtube.com/watch?v=e37ULJqx1UY" target="_blank" rel="noopener">
+        <div class="thumb"><img src="https://i.ytimg.com/vi/e37ULJqx1UY/mqdefault.jpg" alt="" loading="lazy"></div>
+        <div class="meta">
+          <div class="card-title">January&#x27;s Waltz Original #classicalmusic #guitar #music #solo #guitarist #classicalguitar #composer</div>
+          <div class="channel">PapitoMusic </div>
+          <div class="pub">2026-12-22 08:30 UTC</div>
+        </div>
+      </a>
+      <a class="card" href="https://www.youtube.com/watch?v=vUnWna37NuQ" target="_blank" rel="noopener">
+        <div class="thumb"><img src="https://i.ytimg.com/vi/vUnWna37NuQ/mqdefault.jpg" alt="" loading="lazy"></div>
+        <div class="meta">
+          <div class="card-title">Daisy Bell (A Bicycle Built for Two) - Harry Dacre</div>
+          <div class="channel">A.J. Potter</div>
+          <div class="pub">2026-12-22 08:16 UTC</div>
+        </div>
+      </a>
+      <a class="card" href="https://www.youtube.com/watch?v=knjUsVGIoKs" target="_blank" rel="noopener">
+        <div class="thumb"><img src="https://i.ytimg.com/vi/knjUsVGIoKs/mqdefault.jpg" alt="" loading="lazy"></div>
+        <div class="meta">
+          <div class="card-title">Brisa de Granada - Spanish Classical Guitar Waltz (Sheet &amp; TAB)</div>
+          <div class="channel">Dien Le Guitar Pro</div>
+          <div class="pub">2026-12-22 08:00 UTC</div>
+        </div>
+      </a>
+      <a class="card" href="https://www.youtube.com/watch?v=Ds9LALzgZ3M" target="_blank" rel="noopener">
+        <div class="thumb"><img src="https://i.ytimg.com/vi/Ds9LALzgZ3M/mqdefault.jpg" alt="" loading="lazy"></div>
+        <div class="meta">
+          <div class="card-title">GREATEST CLASSICAL GUITAR COLLECTION (FERNANDO SOR, TÁRREGA, VILLA-LOBOS, BACH, CARULLI)</div>
+          <div class="channel">Royal Melovra</div>
+          <div class="pub">2026-12-22 08:00 UTC</div>
+        </div>
+      </a>
+      <a class="card" href="https://www.youtube.com/watch?v=lOcvmp2Jm1g" target="_blank" rel="noopener">
+        <div class="thumb"><img src="https://i.ytimg.com/vi/lOcvmp2Jm1g/mqdefault.jpg" alt="" loading="lazy"></div>
+        <div class="meta">
+          <div class="card-title">빌라로보스 쇼로스 1번 기타 악보·TAB | Villa-Lobos Chôros No.1 – Guitar Sheet Music &amp; TAB</div>
+          <div class="channel">악보정서공방 Score Engraving Workshop</div>
+          <div class="pub">2026-12-22 07:17 UTC</div>
+        </div>
+      </a>
+      <a class="card" href="https://www.youtube.com/watch?v=9qKBIapv378" target="_blank" rel="noopener">
+        <div class="thumb"><img src="https://i.ytimg.com/vi/9qKBIapv378/mqdefault.jpg" alt="" loading="lazy"></div>
+        <div class="meta">
+          <div class="card-title">텔레만 환상곡 9번 시칠리아나 기타 악보·TAB | Telemann Fantasia No.9 Siciliana – Guitar Sheet Music &amp; TAB</div>
+          <div class="channel">악보정서공방 Score Engraving Workshop</div>
+          <div class="pub">2026-12-22 07:17 UTC</div>
+        </div>
+      </a>
+      <a class="card" href="https://www.youtube.com/watch?v=kbfzz4_kJDk" target="_blank" rel="noopener">
+        <div class="thumb"><img src="https://i.ytimg.com/vi/kbfzz4_kJDk/mqdefault.jpg" alt="" loading="lazy"></div>
+        <div class="meta">
+          <div class="card-title">Iberian Inferno 🔥 Passionate Spanish Guitar Music | Flamenco Instrumental (with Score)</div>
+          <div class="channel">TADORIUS Guitar &amp; Scores</div>
+          <div class="pub">2026-12-22 07:15 UTC</div>
+        </div>
+      </a>
+      <a class="card" href="https://www.youtube.com/watch?v=wFCmgZScOk0" target="_blank" rel="noopener">
+        <div class="thumb"><img src="https://i.ytimg.com/vi/wFCmgZScOk0/mqdefault.jpg" alt="" loading="lazy"></div>
+        <div class="meta">
+          <div class="card-title">타레가 마리아 탱고 기타 악보·TAB | Tárrega Tango (María) – Guitar Sheet Music &amp; TAB</div>
+          <div class="channel">악보정서공방 Score Engraving Workshop</div>
+          <div class="pub">2026-12-22 07:14 UTC</div>
+        </div>
+      </a>
+      <a class="card" href="https://www.youtube.com/watch?v=1DkhlYA9U9M" target="_blank" rel="noopener">
+        <div class="thumb"><img src="https://i.ytimg.com/vi/1DkhlYA9U9M/mqdefault.jpg" alt="" loading="lazy"></div>
+        <div class="meta">
+          <div class="card-title">리스트 사랑의 꿈 기타 악보·TAB | Liszt Liebestraum – Guitar Sheet Music &amp; TAB</div>
+          <div class="channel">악보정서공방 Score Engraving Workshop</div>
+          <div class="pub">2026-12-22 07:16 UTC</div>
+        </div>
+      </a>
+      <a class="card" href="https://www.youtube.com/watch?v=_n96B80wPm8" target="_blank" rel="noopener">
+        <div class="thumb"><img src="https://i.ytimg.com/vi/_n96B80wPm8/mqdefault.jpg" alt="" loading="lazy"></div>
+        <div class="meta">
+          <div class="card-title">A Journey into Peace | Beautiful Classical Guitar Music for Relaxation, Sleep &amp; Meditation</div>
+          <div class="channel">홍경만의 신앙 샘터</div>
+          <div class="pub">2026-12-22 06:30 UTC</div>
+        </div>
+      </a>
+      <a class="card" href="https://www.youtube.com/watch?v=24fNgzjajvY" target="_blank" rel="noopener">
+        <div class="thumb"><img src="https://i.ytimg.com/vi/24fNgzjajvY/mqdefault.jpg" alt="" loading="lazy"></div>
+        <div class="meta">
+          <div class="card-title">Dreamy Classic Rock Guitar | Peaceful Music for Late Night Vibes</div>
+          <div class="channel">Golden Hour Guitar Radio</div>
+          <div class="pub">2026-12-22 06:00 UTC</div>
+        </div>
+      </a>
+      <a class="card" href="https://www.youtube.com/watch?v=kX_6cfr66iA" target="_blank" rel="noopener">
+        <div class="thumb"><img src="https://i.ytimg.com/vi/kX_6cfr66iA/mqdefault.jpg" alt="" loading="lazy"></div>
+        <div class="meta">
+          <div class="card-title">New single “ Harp and bow״ #classicalguitar #guitar #doublebass #music out today.</div>
+          <div class="channel">George Nazos</div>
+          <div class="pub">2026-12-22 05:58 UTC</div>
+        </div>
+      </a>
+      <a class="card" href="https://www.youtube.com/watch?v=0lLv1PY_En8" target="_blank" rel="noopener">
+        <div class="thumb"><img src="https://i.ytimg.com/vi/0lLv1PY_En8/mqdefault.jpg" alt="" loading="lazy"></div>
+        <div class="meta">
+          <div class="card-title">Nicu Alifantis - Decembre (December) | Classical Guitar Fingerstyle Cover</div>
+          <div class="channel">Ţîru Andrei Angel (Claudia &amp; Julie &amp; Jessica)</div>
+          <div class="pub">2026-12-22 05:50 UTC</div>
+        </div>
+      </a>
+      <a class="card" href="https://www.youtube.com/watch?v=jUbTcqlOCic" target="_blank" rel="noopener">
+        <div class="thumb"><img src="https://i.ytimg.com/vi/jUbTcqlOCic/mqdefault.jpg" alt="" loading="lazy"></div>
+        <div class="meta">
+          <div class="card-title">1st Winter Concert | Roger Tristao Adao – Classical Guitar | The Calcutta School of Music</div>
+          <div class="channel">THE CSM- The Calcutta School of Music</div>
+          <div class="pub">2026-12-22 05:30 UTC</div>
+        </div>
+      </a>
+      <a class="card" href="https://www.youtube.com/watch?v=NbVH0TiUiUg" target="_blank" rel="noopener">
+        <div class="thumb"><img src="https://i.ytimg.com/vi/NbVH0TiUiUg/mqdefault.jpg" alt="" loading="lazy"></div>
+        <div class="meta">
+          <div class="card-title">Lullaby Of Birdland // guitar arrangement #guitar #jazz #jazzstandart #music #solo</div>
+          <div class="channel">Vladislav Kuchynski</div>
+          <div class="pub">2026-12-22 05:27 UTC</div>
+        </div>
+      </a>
+      <a class="card" href="https://www.youtube.com/watch?v=UM5lyKUmPQE" target="_blank" rel="noopener">
+        <div class="thumb"><img src="https://i.ytimg.com/vi/UM5lyKUmPQE/mqdefault.jpg" alt="" loading="lazy"></div>
+        <div class="meta">
+          <div class="card-title">Brisa de Granada - Spanish Classical Guitar Waltz</div>
+          <div class="channel">Dien Le Guitar Pro</div>
+          <div class="pub">2026-12-22 05:00 UTC</div>
+        </div>
+      </a>
+      <a class="card" href="https://www.youtube.com/watch?v=w8qU05sqa7M" target="_blank" rel="noopener">
+        <div class="thumb"><img src="https://i.ytimg.com/vi/w8qU05sqa7M/mqdefault.jpg" alt="" loading="lazy"></div>
+        <div class="meta">
+          <div class="card-title">The Aerial Drifts | Rhythmic Displacement Under a Held Melody | LTP MUSIC</div>
+          <div class="channel">LTP Music Learning HUB</div>
+          <div class="pub">2026-12-22 04:50 UTC</div>
+        </div>
+      </a>
+      <a class="card" href="https://www.youtube.com/watch?v=wZnRiPdpSVM" target="_blank" rel="noopener">
+        <div class="thumb"><img src="https://i.ytimg.com/vi/wZnRiPdpSVM/mqdefault.jpg" alt="" loading="lazy"></div>
+        <div class="meta">
+          <div class="card-title">에스테베 사랑의 탄식 기타 악보·TAB | Ferrer Plainte Amoureuse Op.42 No.1 – Guitar Sheet Music &amp; TAB</div>
+          <div class="channel">악보정서공방 Score Engraving Workshop</div>
+          <div class="pub">2026-12-22 04:09 UTC</div>
+        </div>
+      </a>
+      <a class="card" href="https://www.youtube.com/watch?v=zTNL_BlTQMg" target="_blank" rel="noopener">
+        <div class="thumb"><img src="https://i.ytimg.com/vi/zTNL_BlTQMg/mqdefault.jpg" alt="" loading="lazy"></div>
+        <div class="meta">
+          <div class="card-title">알폰소 10세 성모 마리아 찬가 기타 악보·TAB | Cantigas de Santa María – Guitar Sheet Music &amp; TAB</div>
+          <div class="channel">악보정서공방 Score Engraving Workshop</div>
+          <div class="pub">2026-12-22 04:10 UTC</div>
+        </div>
+      </a>
+      <a class="card" href="https://www.youtube.com/watch?v=TZNN03bcnP8" target="_blank" rel="noopener">
+        <div class="thumb"><img src="https://i.ytimg.com/vi/TZNN03bcnP8/mqdefault.jpg" alt="" loading="lazy"></div>
+        <div class="meta">
+          <div class="card-title">에스테베 스페인 왈츠 기타 악보·TAB | Ferrer Vals Español – Guitar Sheet Music &amp; TAB</div>
+          <div class="channel">악보정서공방 Score Engraving Workshop</div>
+          <div class="pub">2026-12-22 04:08 UTC</div>
+        </div>
+      </a>
+      <a class="card" href="https://www.youtube.com/watch?v=h3F2qc3uMPo" target="_blank" rel="noopener">
+        <div class="thumb"><img src="https://i.ytimg.com/vi/h3F2qc3uMPo/mqdefault.jpg" alt="" loading="lazy"></div>
+        <div class="meta">
+          <div class="card-title">타레가 마리아 가보트 기타 악보·TAB | Tárrega María (Gavotte) – Guitar Sheet Music &amp; TAB</div>
+          <div class="channel">악보정서공방 Score Engraving Workshop</div>
+          <div class="pub">2026-12-22 04:08 UTC</div>
+        </div>
+      </a>
+      <a class="card" href="https://www.youtube.com/watch?v=k48A25d3kWI" target="_blank" rel="noopener">
+        <div class="thumb"><img src="https://i.ytimg.com/vi/k48A25d3kWI/mqdefault.jpg" alt="" loading="lazy"></div>
+        <div class="meta">
+          <div class="card-title">몰리노 전주곡 가단조 기타 악보·TAB | Molino Prelude in A minor – Guitar Sheet Music &amp; TAB</div>
+          <div class="channel">악보정서공방 Score Engraving Workshop</div>
+          <div class="pub">2026-12-22 04:07 UTC</div>
+        </div>
+      </a>
+      <a class="card" href="https://www.youtube.com/watch?v=ZVfIQ_bwC0c" target="_blank" rel="noopener">
+        <div class="thumb"><img src="https://i.ytimg.com/vi/ZVfIQ_bwC0c/mqdefault.jpg" alt="" loading="lazy"></div>
+        <div class="meta">
+          <div class="card-title">Felicidade 🌞 – Roland Dyens | Brazilian Music on Classical Guitar #shorts</div>
+          <div class="channel">Leon Lee</div>
+          <div class="pub">2026-12-22 04:00 UTC</div>
+        </div>
+      </a>
+      <a class="card" href="https://www.youtube.com/watch?v=eAUclA2gju4" target="_blank" rel="noopener">
+        <div class="thumb"><img src="https://i.ytimg.com/vi/eAUclA2gju4/mqdefault.jpg" alt="" loading="lazy"></div>
+        <div class="meta">
+          <div class="card-title">Romantic Mediterranean Guitar 🌅 Peaceful Italian Music</div>
+          <div class="channel">musdep</div>
+          <div class="pub">2026-12-21 20:27 UTC</div>
+        </div>
+      </a>
+      <a class="card" href="https://www.youtube.com/watch?v=5f8mSeSHWFw" target="_blank" rel="noopener">
+        <div class="thumb"><img src="https://i.ytimg.com/vi/5f8mSeSHWFw/mqdefault.jpg" alt="" loading="lazy"></div>
+        <div class="meta">
+          <div class="card-title">Spanish-Style Classical Guitar #shorts #video #music #guitar #song</div>
+          <div class="channel">Chad113</div>
+          <div class="pub">2026-12-22 03:34 UTC</div>
+        </div>
+      </a>
+      <a class="card" href="https://www.youtube.com/watch?v=bt7Hy-mXd5I" target="_blank" rel="noopener">
+        <div class="thumb"><img src="https://i.ytimg.com/vi/bt7Hy-mXd5I/mqdefault.jpg" alt="" loading="lazy"></div>
+        <div class="meta">
+          <div class="card-title">O Holy Night #classicalguitar #christmasmusic</div>
+          <div class="channel">Tristan Crockett</div>
+          <div class="pub">2026-12-22 03:27 UTC</div>
+        </div>
+      </a>
+      <a class="card" href="https://www.youtube.com/watch?v=DP58O7lU4Uo" target="_blank" rel="noopener">
+        <div class="thumb"><img src="https://i.ytimg.com/vi/DP58O7lU4Uo/mqdefault.jpg" alt="" loading="lazy"></div>
+        <div class="meta">
+          <div class="card-title">Luca Pollastro 2026 | Italian Concert Classical Guitar – Satie, Torroba &amp; Villa-Lobos  </div>
+          <div class="channel">Grandguitarsalon</div>
+          <div class="pub">2026-12-22 03:24 UTC</div>
+        </div>
+      </a>
+      <a class="card" href="https://www.youtube.com/watch?v=xzEBHCCjAFA" target="_blank" rel="noopener">
+        <div class="thumb"><img src="https://i.ytimg.com/vi/xzEBHCCjAFA/mqdefault.jpg" alt="" loading="lazy"></div>
+        <div class="meta">
+          <div class="card-title">Torroba – Ya llega el invierno | Luca Pollastro 2026 Classical Guitar #fyp #guitar #music </div>
+          <div class="channel">Grandguitarsalon</div>
+          <div class="pub">2026-12-22 03:25 UTC</div>
+        </div>
+      </a>
+      <a class="card" href="https://www.youtube.com/watch?v=_KQU6Jm_6eQ" target="_blank" rel="noopener">
+        <div class="thumb"><img src="https://i.ytimg.com/vi/_KQU6Jm_6eQ/mqdefault.jpg" alt="" loading="lazy"></div>
+        <div class="meta">
+          <div class="card-title">🎸 A gentle, flowing holiday score for Alto Recorder and Guitar! #holidaymusic #sheetmusic</div>
+          <div class="channel">Guilherme Facchetti Arrangements</div>
+          <div class="pub">2026-12-22 03:15 UTC</div>
+        </div>
+      </a>
+      <a class="card" href="https://www.youtube.com/watch?v=mN4Fu9Fp1o0" target="_blank" rel="noopener">
+        <div class="thumb"><img src="https://i.ytimg.com/vi/mN4Fu9Fp1o0/mqdefault.jpg" alt="" loading="lazy"></div>
+        <div class="meta">
+          <div class="card-title">AC/DC, Gary Moore, ZZ Top – Classic Rock &amp; Heavy Blues Guitar</div>
+          <div class="channel">Azzaim</div>
+          <div class="pub">2026-12-22 03:03 UTC</div>
+        </div>
+      </a>
+      <a class="card" href="https://www.youtube.com/watch?v=Z6c3CiAuftI" target="_blank" rel="noopener">
+        <div class="thumb"><img src="https://i.ytimg.com/vi/Z6c3CiAuftI/mqdefault.jpg" alt="" loading="lazy"></div>
+        <div class="meta">
+          <div class="card-title">Prelude in b minor from the 24 Preludes by Manuel Maria Ponce</div>
+          <div class="channel">Patrick Lui</div>
+          <div class="pub">2026-12-22 03:01 UTC</div>
+        </div>
+      </a>
+      <a class="card" href="https://www.youtube.com/watch?v=U0lS_dXsNyA" target="_blank" rel="noopener">
+        <div class="thumb"><img src="https://i.ytimg.com/vi/U0lS_dXsNyA/mqdefault.jpg" alt="" loading="lazy"></div>
+        <div class="meta">
+          <div class="card-title">The First Noel - Arranged for A. Rec. and Guitar</div>
+          <div class="channel">Guilherme Facchetti Arrangements</div>
+          <div class="pub">2026-12-22 03:00 UTC</div>
+        </div>
+      </a>
+      <a class="card" href="https://www.youtube.com/watch?v=GeD8je-r7rs" target="_blank" rel="noopener">
+        <div class="thumb"><img src="https://i.ytimg.com/vi/GeD8je-r7rs/mqdefault.jpg" alt="" loading="lazy"></div>
+        <div class="meta">
+          <div class="card-title">Jingle Bells🎄| Fun Classical Guitar Arrangement by Tommy Flint</div>
+          <div class="channel">Karla García </div>
+          <div class="pub">2026-12-22 02:55 UTC</div>
+        </div>
+      </a>
+      <a class="card" href="https://www.youtube.com/watch?v=SYSUKgTmh9k" target="_blank" rel="noopener">
+        <div class="thumb"><img src="https://i.ytimg.com/vi/SYSUKgTmh9k/mqdefault.jpg" alt="" loading="lazy"></div>
+        <div class="meta">
+          <div class="card-title">Island Relaxation 🌴 2 Hours of Latin Classical Guitar &amp; Ocean Waves | Tropical Beach Ambience</div>
+          <div class="channel">Weerdogirl</div>
+          <div class="pub">2026-12-22 02:51 UTC</div>
+        </div>
+      </a>
+      <a class="card" href="https://www.youtube.com/watch?v=XNqfbsb-PWE" target="_blank" rel="noopener">
+        <div class="thumb"><img src="https://i.ytimg.com/vi/XNqfbsb-PWE/mqdefault.jpg" alt="" loading="lazy"></div>
+        <div class="meta">
+          <div class="card-title">Soft Italian Guitar 🎶 Relaxing Acoustic Music for Slow Living</div>
+          <div class="channel">musdep</div>
+          <div class="pub">2026-12-22 02:38 UTC</div>
+        </div>
+      </a>
+      <a class="card" href="https://www.youtube.com/watch?v=gdQ4ZCg9GGo" target="_blank" rel="noopener">
+        <div class="thumb"><img src="https://i.ytimg.com/vi/gdQ4ZCg9GGo/mqdefault.jpg" alt="" loading="lazy"></div>
+        <div class="meta">
+          <div class="card-title">Sense of Safety - I am Setsuna on classical guitar</div>
+          <div class="channel">Simon Paul Guitar</div>
+          <div class="pub">2026-12-22 02:31 UTC</div>
+        </div>
+      </a>
+      <a class="card" href="https://www.youtube.com/watch?v=zPezjETWmaY" target="_blank" rel="noopener">
+        <div class="thumb"><img src="https://i.ytimg.com/vi/zPezjETWmaY/mqdefault.jpg" alt="" loading="lazy"></div>
+        <div class="meta">
+          <div class="card-title">Vivaldi’s Spring on One Classical Guitar | The Four Seasons #Shorts</div>
+          <div class="channel">Nightly Build Audio</div>
+          <div class="pub">2026-12-22 02:00 UTC</div>
+        </div>
+      </a>
+      <a class="card" href="https://www.youtube.com/watch?v=DBejMLECl34" target="_blank" rel="noopener">
+        <div class="thumb"><img src="https://i.ytimg.com/vi/DBejMLECl34/mqdefault.jpg" alt="" loading="lazy"></div>
+        <div class="meta">
+          <div class="card-title">Habanera de la Noche – Solo Classical Guitar (Sheet &amp; Tabs)</div>
+          <div class="channel">Dien Le Guitar Pro</div>
+          <div class="pub">2026-12-22 02:00 UTC</div>
+        </div>
+      </a>
+      <a class="card" href="https://www.youtube.com/watch?v=CbvEs1RUuq4" target="_blank" rel="noopener">
+        <div class="thumb"><img src="https://i.ytimg.com/vi/CbvEs1RUuq4/mqdefault.jpg" alt="" loading="lazy"></div>
+        <div class="meta">
+          <div class="card-title">Ruby Tuesday – Eric Henderson | Classical Guitar Performance</div>
+          <div class="channel">Eric Henderson</div>
+          <div class="pub">2026-12-22 02:00 UTC</div>
+        </div>
+      </a>
+    </div>
+  </section>
+  <section>
+    <div class="section-head">
+      <h2>アコースティックギター・カバー <span class="count">(50件)</span></h2>
+      <a class="play-all" href="https://www.youtube.com/watch_videos?video_ids=6QS0Yrvadlc,G8HHonfzxoU,CL1eqATzQI8,zFec5higvL8,6faSo-vc2tk,7ac9ai-WBuE,9xKA1u1jnsI,JVbTbVhRLbA,yYLF7lA38UY,-r2GaW6eWpw,QNOdz_wDM0k,mw4NLE-2k-w,oyNbC2RE-m0,-CASZp7ziFA,-uSa2GFepXA,1net7YDqHbw,IwO-CNbH-CI,bS5Xqs-Lg94,T0Xj_lWoLNo,19stiQXIR0Q,7mpW4uYbpIU,2rWmNxrhi6Y,2c2UrwHS4eE,uydW5pNjSxc,IIDGCxE0v-M,bjF9h1JnIPg,4g_0iWXKQdQ,ifwXKJQTZBY,zKheVUlvxq8,11mza58wFXg,YFv77M04lXw,9ZW1vUhdBW4,15AWBibHmkc,zN2CT2q_KjE,q3qIpbxe-KE,ZAi1B4vG7OQ,7tAx3j1SzAs,_3ZuWaDI-eY,JMS8OU9_Wvk,h-UwfRIkI2Y,8jD-P0aTCb0,-m9QupIRHuU,7cHEtImqQLc,3-WzCvhHArU,QF3INLIDPAY,_q099ZAASIY,iZt_hf67jBs,b_dyNG__guk,n__uxwv7zxw,UThYsmzxrqw" target="_blank" rel="noopener">&#9654; 全部まとめて再生</a>
+    </div>
+    <div class="grid">
+      <a class="card" href="https://www.youtube.com/watch?v=6QS0Yrvadlc" target="_blank" rel="noopener">
+        <div class="thumb"><img src="https://i.ytimg.com/vi/6QS0Yrvadlc/mqdefault.jpg" alt="" loading="lazy"></div>
+        <div class="meta">
+          <div class="card-title">泣かないで恋人よ / THE BLUE HEARTS｜Acoustic Guitar Cover</div>
+          <div class="channel">しゅんのうたちゃん</div>
+          <div class="pub">2026-12-22 11:00 UTC</div>
+        </div>
+      </a>
+      <a class="card" href="https://www.youtube.com/watch?v=G8HHonfzxoU" target="_blank" rel="noopener">
+        <div class="thumb"><img src="https://i.ytimg.com/vi/G8HHonfzxoU/mqdefault.jpg" alt="" loading="lazy"></div>
+        <div class="meta">
+          <div class="card-title">sad song from Narnia (the call)</div>
+          <div class="channel">Nastka </div>
+          <div class="pub">2026-12-22 11:00 UTC</div>
+        </div>
+      </a>
+      <a class="card" href="https://www.youtube.com/watch?v=CL1eqATzQI8" target="_blank" rel="noopener">
+        <div class="thumb"><img src="https://i.ytimg.com/vi/CL1eqATzQI8/mqdefault.jpg" alt="" loading="lazy"></div>
+        <div class="meta">
+          <div class="card-title">The Horses by Daryl Braithwaite #acoustic #guitar #cover</div>
+          <div class="channel">Jimmy E Hunt</div>
+          <div class="pub">2026-12-22 11:00 UTC</div>
+        </div>
+      </a>
+      <a class="card" href="https://www.youtube.com/watch?v=zFec5higvL8" target="_blank" rel="noopener">
+        <div class="thumb"><img src="https://i.ytimg.com/vi/zFec5higvL8/mqdefault.jpg" alt="" loading="lazy"></div>
+        <div class="meta">
+          <div class="card-title">Killing In The Name #guitar #guitarhouse #guitarhouse #guitarcover #guitartutorial #acousticguitar</div>
+          <div class="channel">Chords Music</div>
+          <div class="pub">2026-12-22 11:00 UTC</div>
+        </div>
+      </a>
+      <a class="card" href="https://www.youtube.com/watch?v=6faSo-vc2tk" target="_blank" rel="noopener">
+        <div class="thumb"><img src="https://i.ytimg.com/vi/6faSo-vc2tk/mqdefault.jpg" alt="" loading="lazy"></div>
+        <div class="meta">
+          <div class="card-title">New edit #guitarcover #love #coke600 #song #cokefest #acousticguitar #radheshyam</div>
+          <div class="channel">Give you vibes</div>
+          <div class="pub">2026-12-22 10:58 UTC</div>
+        </div>
+      </a>
+      <a class="card" href="https://www.youtube.com/watch?v=7ac9ai-WBuE" target="_blank" rel="noopener">
+        <div class="thumb"><img src="https://i.ytimg.com/vi/7ac9ai-WBuE/mqdefault.jpg" alt="" loading="lazy"></div>
+        <div class="meta">
+          <div class="card-title">Father and Son Acoustic Guitar Cover🎶 #songcover</div>
+          <div class="channel">Fel Vibes 🎸🎶</div>
+          <div class="pub">2026-12-22 10:41 UTC</div>
+        </div>
+      </a>
+      <a class="card" href="https://www.youtube.com/watch?v=9xKA1u1jnsI" target="_blank" rel="noopener">
+        <div class="thumb"><img src="https://i.ytimg.com/vi/9xKA1u1jnsI/mqdefault.jpg" alt="" loading="lazy"></div>
+        <div class="meta">
+          <div class="card-title">Bengali x Hindi Wedding Mashup ❤️ | Guitar Cover with Friends | ChordCanvas</div>
+          <div class="channel">ChordCanvas</div>
+          <div class="pub">2026-12-22 10:30 UTC</div>
+        </div>
+      </a>
+      <a class="card" href="https://www.youtube.com/watch?v=JVbTbVhRLbA" target="_blank" rel="noopener">
+        <div class="thumb"><img src="https://i.ytimg.com/vi/JVbTbVhRLbA/mqdefault.jpg" alt="" loading="lazy"></div>
+        <div class="meta">
+          <div class="card-title">&quot;Beauty and The Beast&quot;-Fingerstyle Guitar</div>
+          <div class="channel">Firman Guitar</div>
+          <div class="pub">2026-12-22 10:24 UTC</div>
+        </div>
+      </a>
+      <a class="card" href="https://www.youtube.com/watch?v=yYLF7lA38UY" target="_blank" rel="noopener">
+        <div class="thumb"><img src="https://i.ytimg.com/vi/yYLF7lA38UY/mqdefault.jpg" alt="" loading="lazy"></div>
+        <div class="meta">
+          <div class="card-title">Jab Jab Tere Paas Main Aaya ❤️🎸 | Soulful Guitar Cover | Arijit Singh Vibes ✨ #Shorts</div>
+          <div class="channel">Acoustic AK</div>
+          <div class="pub">2026-12-22 10:20 UTC</div>
+        </div>
+      </a>
+      <a class="card" href="https://www.youtube.com/watch?v=-r2GaW6eWpw" target="_blank" rel="noopener">
+        <div class="thumb"><img src="https://i.ytimg.com/vi/-r2GaW6eWpw/mqdefault.jpg" alt="" loading="lazy"></div>
+        <div class="meta">
+          <div class="card-title">Saiyyan (Refresh) – Kailash Kher | Acoustic Guitar Cover | Mayank Tilwankar</div>
+          <div class="channel">Mayank Tilwankar</div>
+          <div class="pub">2026-12-22 10:15 UTC</div>
+        </div>
+      </a>
+      <a class="card" href="https://www.youtube.com/watch?v=QNOdz_wDM0k" target="_blank" rel="noopener">
+        <div class="thumb"><img src="https://i.ytimg.com/vi/QNOdz_wDM0k/mqdefault.jpg" alt="" loading="lazy"></div>
+        <div class="meta">
+          <div class="card-title">552. 🎸 Student&#x27;s Impressive Acoustic Guitar Performance. 22/12/2026</div>
+          <div class="channel">@world of music</div>
+          <div class="pub">2026-12-22 10:04 UTC</div>
+        </div>
+      </a>
+      <a class="card" href="https://www.youtube.com/watch?v=mw4NLE-2k-w" target="_blank" rel="noopener">
+        <div class="thumb"><img src="https://i.ytimg.com/vi/mw4NLE-2k-w/mqdefault.jpg" alt="" loading="lazy"></div>
+        <div class="meta">
+          <div class="card-title">🎸 Romantic Bengali Acoustic Guitar Performance</div>
+          <div class="channel">Md.Motiur Rahman</div>
+          <div class="pub">2026-12-22 09:39 UTC</div>
+        </div>
+      </a>
+      <a class="card" href="https://www.youtube.com/watch?v=oyNbC2RE-m0" target="_blank" rel="noopener">
+        <div class="thumb"><img src="https://i.ytimg.com/vi/oyNbC2RE-m0/mqdefault.jpg" alt="" loading="lazy"></div>
+        <div class="meta">
+          <div class="card-title">naughty boy, sam smith - la la la #samsmith #lalala #cover #singing #acoustic</div>
+          <div class="channel">Cargo Grey</div>
+          <div class="pub">2026-12-22 09:35 UTC</div>
+        </div>
+      </a>
+      <a class="card" href="https://www.youtube.com/watch?v=-CASZp7ziFA" target="_blank" rel="noopener">
+        <div class="thumb"><img src="https://i.ytimg.com/vi/-CASZp7ziFA/mqdefault.jpg" alt="" loading="lazy"></div>
+        <div class="meta">
+          <div class="card-title">Kids Perform &quot;Silent Night&quot; on acoustic guitar cover by music school kids.</div>
+          <div class="channel">Dayan Momin</div>
+          <div class="pub">2026-12-22 09:30 UTC</div>
+        </div>
+      </a>
+      <a class="card" href="https://www.youtube.com/watch?v=-uSa2GFepXA" target="_blank" rel="noopener">
+        <div class="thumb"><img src="https://i.ytimg.com/vi/-uSa2GFepXA/mqdefault.jpg" alt="" loading="lazy"></div>
+        <div class="meta">
+          <div class="card-title">Shyri and jamming at jubblie walk mohali #vanshguitarist #guitar #foryou #trending #guitarcover</div>
+          <div class="channel">Vansh guitarist </div>
+          <div class="pub">2026-12-22 09:30 UTC</div>
+        </div>
+      </a>
+      <a class="card" href="https://www.youtube.com/watch?v=1net7YDqHbw" target="_blank" rel="noopener">
+        <div class="thumb"><img src="https://i.ytimg.com/vi/1net7YDqHbw/mqdefault.jpg" alt="" loading="lazy"></div>
+        <div class="meta">
+          <div class="card-title">Naray Baran - Acoustic Cover #music #guitar #trending #guitarcover #song</div>
+          <div class="channel">Demo Awan</div>
+          <div class="pub">2026-12-22 09:04 UTC</div>
+        </div>
+      </a>
+      <a class="card" href="https://www.youtube.com/watch?v=IwO-CNbH-CI" target="_blank" rel="noopener">
+        <div class="thumb"><img src="https://i.ytimg.com/vi/IwO-CNbH-CI/mqdefault.jpg" alt="" loading="lazy"></div>
+        <div class="meta">
+          <div class="card-title">&quot;Hold My Hand&quot;,  Hootie &amp; The Blowfish        Acoustic Guitar Cover                   #acousticcover</div>
+          <div class="channel">Gary Wahlgren</div>
+          <div class="pub">2026-12-22 09:00 UTC</div>
+        </div>
+      </a>
+      <a class="card" href="https://www.youtube.com/watch?v=bS5Xqs-Lg94" target="_blank" rel="noopener">
+        <div class="thumb"><img src="https://i.ytimg.com/vi/bS5Xqs-Lg94/mqdefault.jpg" alt="" loading="lazy"></div>
+        <div class="meta">
+          <div class="card-title">Jamaica Farewell — Harry Belafonte | Acoustic Guitar Cover #shorts</div>
+          <div class="channel">Six Strings &amp; Soul</div>
+          <div class="pub">2026-12-22 08:35 UTC</div>
+        </div>
+      </a>
+      <a class="card" href="https://www.youtube.com/watch?v=T0Xj_lWoLNo" target="_blank" rel="noopener">
+        <div class="thumb"><img src="https://i.ytimg.com/vi/T0Xj_lWoLNo/mqdefault.jpg" alt="" loading="lazy"></div>
+        <div class="meta">
+          <div class="card-title">Agar Tum Saath Ho - Unplugged version (Acoustic guitar cover) Alka Yagnik &amp; Arijit Singh song • yjhd</div>
+          <div class="channel">Riya Ranjan</div>
+          <div class="pub">2026-12-22 07:33 UTC</div>
+        </div>
+      </a>
+      <a class="card" href="https://www.youtube.com/watch?v=19stiQXIR0Q" target="_blank" rel="noopener">
+        <div class="thumb"><img src="https://i.ytimg.com/vi/19stiQXIR0Q/mqdefault.jpg" alt="" loading="lazy"></div>
+        <div class="meta">
+          <div class="card-title">Sahiba ❤️ | Acoustic Guitar Cover 🎸 #shorts #guitar #acousticguitar #guitarcover #music #strumify</div>
+          <div class="channel">Strumify</div>
+          <div class="pub">2026-12-22 06:59 UTC</div>
+        </div>
+      </a>
+      <a class="card" href="https://www.youtube.com/watch?v=7mpW4uYbpIU" target="_blank" rel="noopener">
+        <div class="thumb"><img src="https://i.ytimg.com/vi/7mpW4uYbpIU/mqdefault.jpg" alt="" loading="lazy"></div>
+        <div class="meta">
+          <div class="card-title">ta tu trong đêm #cover #guitarcover #nhacvang #short #tatutrongdem</div>
+          <div class="channel">Hiếu hài hước </div>
+          <div class="pub">2026-12-22 06:25 UTC</div>
+        </div>
+      </a>
+      <a class="card" href="https://www.youtube.com/watch?v=2rWmNxrhi6Y" target="_blank" rel="noopener">
+        <div class="thumb"><img src="https://i.ytimg.com/vi/2rWmNxrhi6Y/mqdefault.jpg" alt="" loading="lazy"></div>
+        <div class="meta">
+          <div class="card-title">chandol - check up #chandol #acoustic #guitar #cover</div>
+          <div class="channel">breynan</div>
+          <div class="pub">2026-12-22 06:26 UTC</div>
+        </div>
+      </a>
+      <a class="card" href="https://www.youtube.com/watch?v=2c2UrwHS4eE" target="_blank" rel="noopener">
+        <div class="thumb"><img src="https://i.ytimg.com/vi/2c2UrwHS4eE/mqdefault.jpg" alt="" loading="lazy"></div>
+        <div class="meta">
+          <div class="card-title">Ishq jaise hai ek aandhi || TUMSE MILKE DIL KA || #shorts #aesthetic #love #cover #acousticguitar</div>
+          <div class="channel">Simple guitar</div>
+          <div class="pub">2026-12-22 06:06 UTC</div>
+        </div>
+      </a>
+      <a class="card" href="https://www.youtube.com/watch?v=uydW5pNjSxc" target="_blank" rel="noopener">
+        <div class="thumb"><img src="https://i.ytimg.com/vi/uydW5pNjSxc/mqdefault.jpg" alt="" loading="lazy"></div>
+        <div class="meta">
+          <div class="card-title">ขอ - lomosonic | Guitar cover</div>
+          <div class="channel">Torkiet</div>
+          <div class="pub">2026-12-22 06:05 UTC</div>
+        </div>
+      </a>
+      <a class="card" href="https://www.youtube.com/watch?v=IIDGCxE0v-M" target="_blank" rel="noopener">
+        <div class="thumb"><img src="https://i.ytimg.com/vi/IIDGCxE0v-M/mqdefault.jpg" alt="" loading="lazy"></div>
+        <div class="meta">
+          <div class="card-title">Acoustic Guitar Cover | ESTAÇÕES (Banda Catedral)</div>
+          <div class="channel">Padilha Sounds</div>
+          <div class="pub">2026-12-22 01:00 UTC</div>
+        </div>
+      </a>
+      <a class="card" href="https://www.youtube.com/watch?v=bjF9h1JnIPg" target="_blank" rel="noopener">
+        <div class="thumb"><img src="https://i.ytimg.com/vi/bjF9h1JnIPg/mqdefault.jpg" alt="" loading="lazy"></div>
+        <div class="meta">
+          <div class="card-title">#jesuslovesyou #proverbs #3:2 #happybirthday #guitar</div>
+          <div class="channel">Sandra Steuber</div>
+          <div class="pub">2026-12-22 05:35 UTC</div>
+        </div>
+      </a>
+      <a class="card" href="https://www.youtube.com/watch?v=4g_0iWXKQdQ" target="_blank" rel="noopener">
+        <div class="thumb"><img src="https://i.ytimg.com/vi/4g_0iWXKQdQ/mqdefault.jpg" alt="" loading="lazy"></div>
+        <div class="meta">
+          <div class="card-title">Jingle Bell Rock Acoustic Guitar Cover #guitar #guitarcover  #acoustic #christmas  #music #guitarra</div>
+          <div class="channel">parker_guitar</div>
+          <div class="pub">2026-12-22 05:22 UTC</div>
+        </div>
+      </a>
+      <a class="card" href="https://www.youtube.com/watch?v=ifwXKJQTZBY" target="_blank" rel="noopener">
+        <div class="thumb"><img src="https://i.ytimg.com/vi/ifwXKJQTZBY/mqdefault.jpg" alt="" loading="lazy"></div>
+        <div class="meta">
+          <div class="card-title">You&#x27;re Still the One — Acoustic Guitar Cover 🎸</div>
+          <div class="channel">One Guitar One Voice</div>
+          <div class="pub">2026-12-22 05:17 UTC</div>
+        </div>
+      </a>
+      <a class="card" href="https://www.youtube.com/watch?v=zKheVUlvxq8" target="_blank" rel="noopener">
+        <div class="thumb"><img src="https://i.ytimg.com/vi/zKheVUlvxq8/mqdefault.jpg" alt="" loading="lazy"></div>
+        <div class="meta">
+          <div class="card-title">Kaun Tujhe Acoustic Guitar Cover | Lyrics Video 🎸✨</div>
+          <div class="channel">THE MUSIC SAAD</div>
+          <div class="pub">2026-12-22 05:15 UTC</div>
+        </div>
+      </a>
+      <a class="card" href="https://www.youtube.com/watch?v=11mza58wFXg" target="_blank" rel="noopener">
+        <div class="thumb"><img src="https://i.ytimg.com/vi/11mza58wFXg/mqdefault.jpg" alt="" loading="lazy"></div>
+        <div class="meta">
+          <div class="card-title">Dear God - Avenged Sevenfold | Guitar Intro Cover 🎸</div>
+          <div class="channel">Dad Guitarist</div>
+          <div class="pub">2026-12-22 05:07 UTC</div>
+        </div>
+      </a>
+      <a class="card" href="https://www.youtube.com/watch?v=YFv77M04lXw" target="_blank" rel="noopener">
+        <div class="thumb"><img src="https://i.ytimg.com/vi/YFv77M04lXw/mqdefault.jpg" alt="" loading="lazy"></div>
+        <div class="meta">
+          <div class="card-title">&quot;Tutti Frutti&quot;,  Little Richard              Acoustic Guitar Cover       #acousticcover #learnguitar</div>
+          <div class="channel">Gary Wahlgren</div>
+          <div class="pub">2026-12-22 05:00 UTC</div>
+        </div>
+      </a>
+      <a class="card" href="https://www.youtube.com/watch?v=9ZW1vUhdBW4" target="_blank" rel="noopener">
+        <div class="thumb"><img src="https://i.ytimg.com/vi/9ZW1vUhdBW4/mqdefault.jpg" alt="" loading="lazy"></div>
+        <div class="meta">
+          <div class="card-title">Stand By Me - Oasis - Guitar Instrumental Cover + Tab #guitarlesson #guitarcover</div>
+          <div class="channel">gitar online</div>
+          <div class="pub">2026-12-22 05:00 UTC</div>
+        </div>
+      </a>
+      <a class="card" href="https://www.youtube.com/watch?v=15AWBibHmkc" target="_blank" rel="noopener">
+        <div class="thumb"><img src="https://i.ytimg.com/vi/15AWBibHmkc/mqdefault.jpg" alt="" loading="lazy"></div>
+        <div class="meta">
+          <div class="card-title">I see fire guitar cover #acousticguitar #guitarcover #shorts #fyp ￼</div>
+          <div class="channel">NOCTECHO</div>
+          <div class="pub">2026-12-22 04:41 UTC</div>
+        </div>
+      </a>
+      <a class="card" href="https://www.youtube.com/watch?v=zN2CT2q_KjE" target="_blank" rel="noopener">
+        <div class="thumb"><img src="https://i.ytimg.com/vi/zN2CT2q_KjE/mqdefault.jpg" alt="" loading="lazy"></div>
+        <div class="meta">
+          <div class="card-title">Glory Of Love (Peter Cetera Cover) #guitarcover #acousticcover #acoustic #guitar #petercetera</div>
+          <div class="channel">Strummin&#x27; Steve</div>
+          <div class="pub">2026-12-22 04:34 UTC</div>
+        </div>
+      </a>
+      <a class="card" href="https://www.youtube.com/watch?v=q3qIpbxe-KE" target="_blank" rel="noopener">
+        <div class="thumb"><img src="https://i.ytimg.com/vi/q3qIpbxe-KE/mqdefault.jpg" alt="" loading="lazy"></div>
+        <div class="meta">
+          <div class="card-title">Come as you are - Nirvana guitar cover  #acousticguitar #nirvana #kurtcobain #fyp #guitar #funny</div>
+          <div class="channel">Silas Garcia</div>
+          <div class="pub">2026-12-22 04:30 UTC</div>
+        </div>
+      </a>
+      <a class="card" href="https://www.youtube.com/watch?v=ZAi1B4vG7OQ" target="_blank" rel="noopener">
+        <div class="thumb"><img src="https://i.ytimg.com/vi/ZAi1B4vG7OQ/mqdefault.jpg" alt="" loading="lazy"></div>
+        <div class="meta">
+          <div class="card-title">Main Agar Kahoon ❤️ | Acoustic Guitar Cover 🎸 #Shorts  #guitarcover #trending #cover</div>
+          <div class="channel">Musical vibes</div>
+          <div class="pub">2026-12-22 04:26 UTC</div>
+        </div>
+      </a>
+      <a class="card" href="https://www.youtube.com/watch?v=7tAx3j1SzAs" target="_blank" rel="noopener">
+        <div class="thumb"><img src="https://i.ytimg.com/vi/7tAx3j1SzAs/mqdefault.jpg" alt="" loading="lazy"></div>
+        <div class="meta">
+          <div class="card-title">&quot;Dampa namin&quot; awiting masarap pakinggan guitar music viral.#youtubeshorts #shortvideo #guitarcover..</div>
+          <div class="channel">Dennis Fortuna</div>
+          <div class="pub">2026-12-22 04:06 UTC</div>
+        </div>
+      </a>
+      <a class="card" href="https://www.youtube.com/watch?v=_3ZuWaDI-eY" target="_blank" rel="noopener">
+        <div class="thumb"><img src="https://i.ytimg.com/vi/_3ZuWaDI-eY/mqdefault.jpg" alt="" loading="lazy"></div>
+        <div class="meta">
+          <div class="card-title">Lazy Eye | Silversun Pickups #dailypractice #acoustic #cover #shorts</div>
+          <div class="channel">Phils Bass Revival</div>
+          <div class="pub">2026-12-22 04:02 UTC</div>
+        </div>
+      </a>
+      <a class="card" href="https://www.youtube.com/watch?v=JMS8OU9_Wvk" target="_blank" rel="noopener">
+        <div class="thumb"><img src="https://i.ytimg.com/vi/JMS8OU9_Wvk/mqdefault.jpg" alt="" loading="lazy"></div>
+        <div class="meta">
+          <div class="card-title">Intro Dinda - Kugiran Masdo Guitar Cover, Cort SFX-MEM OP, D&#x27;addario Strings</div>
+          <div class="channel">Jaya Hutasoit Project</div>
+          <div class="pub">2026-12-22 03:59 UTC</div>
+        </div>
+      </a>
+      <a class="card" href="https://www.youtube.com/watch?v=h-UwfRIkI2Y" target="_blank" rel="noopener">
+        <div class="thumb"><img src="https://i.ytimg.com/vi/h-UwfRIkI2Y/mqdefault.jpg" alt="" loading="lazy"></div>
+        <div class="meta">
+          <div class="card-title">Galway Girl - Ed Sheeran | Acoustic Guitar Cover  #guitarcover #music #acousticguitar</div>
+          <div class="channel">Stefan Shandro </div>
+          <div class="pub">2026-12-22 03:37 UTC</div>
+        </div>
+      </a>
+      <a class="card" href="https://www.youtube.com/watch?v=8jD-P0aTCb0" target="_blank" rel="noopener">
+        <div class="thumb"><img src="https://i.ytimg.com/vi/8jD-P0aTCb0/mqdefault.jpg" alt="" loading="lazy"></div>
+        <div class="meta">
+          <div class="card-title">Anh còn nợ em | Guitar | #anhbaduy #guitar #anhbaduyguitar</div>
+          <div class="channel">Anhbaduy Guitar Cà Mau</div>
+          <div class="pub">2026-12-22 03:13 UTC</div>
+        </div>
+      </a>
+      <a class="card" href="https://www.youtube.com/watch?v=-m9QupIRHuU" target="_blank" rel="noopener">
+        <div class="thumb"><img src="https://i.ytimg.com/vi/-m9QupIRHuU/mqdefault.jpg" alt="" loading="lazy"></div>
+        <div class="meta">
+          <div class="card-title">🎵#Sanam re Acoustic Guitar# Cover Intro#🔥</div>
+          <div class="channel">Prabhu acoustic </div>
+          <div class="pub">2026-12-22 03:07 UTC</div>
+        </div>
+      </a>
+      <a class="card" href="https://www.youtube.com/watch?v=7cHEtImqQLc" target="_blank" rel="noopener">
+        <div class="thumb"><img src="https://i.ytimg.com/vi/7cHEtImqQLc/mqdefault.jpg" alt="" loading="lazy"></div>
+        <div class="meta">
+          <div class="card-title">Hey Ya - OutKast (Acoustic Cover) | Ska Version</div>
+          <div class="channel">Billy DeCristofano</div>
+          <div class="pub">2026-12-22 02:35 UTC</div>
+        </div>
+      </a>
+      <a class="card" href="https://www.youtube.com/watch?v=3-WzCvhHArU" target="_blank" rel="noopener">
+        <div class="thumb"><img src="https://i.ytimg.com/vi/3-WzCvhHArU/mqdefault.jpg" alt="" loading="lazy"></div>
+        <div class="meta">
+          <div class="card-title">Silent Night on Slide Guitar | Resonator Guitar Cover</div>
+          <div class="channel">Who by Water</div>
+          <div class="pub">2026-12-22 02:30 UTC</div>
+        </div>
+      </a>
+      <a class="card" href="https://www.youtube.com/watch?v=QF3INLIDPAY" target="_blank" rel="noopener">
+        <div class="thumb"><img src="https://i.ytimg.com/vi/QF3INLIDPAY/mqdefault.jpg" alt="" loading="lazy"></div>
+        <div class="meta">
+          <div class="card-title">The End Of The World - Sienna Spiro | Cover #guitar #cover #avengers #doomsday</div>
+          <div class="channel">Thành Nguyễn</div>
+          <div class="pub">2026-12-22 02:27 UTC</div>
+        </div>
+      </a>
+      <a class="card" href="https://www.youtube.com/watch?v=_q099ZAASIY" target="_blank" rel="noopener">
+        <div class="thumb"><img src="https://i.ytimg.com/vi/_q099ZAASIY/mqdefault.jpg" alt="" loading="lazy"></div>
+        <div class="meta">
+          <div class="card-title">🎸 A Heartfelt Filipino Acoustic Cover</div>
+          <div class="channel">Ryan De Luna</div>
+          <div class="pub">2026-12-22 02:20 UTC</div>
+        </div>
+      </a>
+      <a class="card" href="https://www.youtube.com/watch?v=iZt_hf67jBs" target="_blank" rel="noopener">
+        <div class="thumb"><img src="https://i.ytimg.com/vi/iZt_hf67jBs/mqdefault.jpg" alt="" loading="lazy"></div>
+        <div class="meta">
+          <div class="card-title">🎸 Moody Acoustic Guitar Solo in the Rain</div>
+          <div class="channel">Dhami Prakash</div>
+          <div class="pub">2026-12-22 02:12 UTC</div>
+        </div>
+      </a>
+      <a class="card" href="https://www.youtube.com/watch?v=b_dyNG__guk" target="_blank" rel="noopener">
+        <div class="thumb"><img src="https://i.ytimg.com/vi/b_dyNG__guk/mqdefault.jpg" alt="" loading="lazy"></div>
+        <div class="meta">
+          <div class="card-title">@sambarber9852 - Dyin Times. Per request from you guys. #acousticcover #cover #acousticguitar</div>
+          <div class="channel">Grafton Crouch</div>
+          <div class="pub">2026-12-22 02:00 UTC</div>
+        </div>
+      </a>
+      <a class="card" href="https://www.youtube.com/watch?v=n__uxwv7zxw" target="_blank" rel="noopener">
+        <div class="thumb"><img src="https://i.ytimg.com/vi/n__uxwv7zxw/mqdefault.jpg" alt="" loading="lazy"></div>
+        <div class="meta">
+          <div class="card-title">&quot;Will The Circle Be Unbroken&quot;,  Johnny Cash       Acoustic Guitar Cover  #acousticcover #learnguitar</div>
+          <div class="channel">Gary Wahlgren</div>
+          <div class="pub">2026-12-22 02:00 UTC</div>
+        </div>
+      </a>
+      <a class="card" href="https://www.youtube.com/watch?v=UThYsmzxrqw" target="_blank" rel="noopener">
+        <div class="thumb"><img src="https://i.ytimg.com/vi/UThYsmzxrqw/mqdefault.jpg" alt="" loading="lazy"></div>
+        <div class="meta">
+          <div class="card-title">Blues Traveler - “Christmas” acoustic cover</div>
+          <div class="channel">Kiri </div>
+          <div class="pub">2026-12-22 01:58 UTC</div>
+        </div>
+      </a>
+    </div>
+  </section>
+  </div>
+</body>
+</html>
